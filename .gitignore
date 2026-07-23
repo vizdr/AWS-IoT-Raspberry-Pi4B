@@ -1,3 +1,9 @@
+# Project-specific
+# AWS IoT device cert/key/policy material - never commit device credentials
+cert/
+# Cloned externally by start.sh; not part of this project's source
+aws-iot-device-sdk-python-v2/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

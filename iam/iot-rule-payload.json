@@ -1,0 +1,13 @@
+{
+  "sql": "SELECT * FROM 'sensors/raspi4b/telemetry'",
+  "description": "Route pseudo-sensor telemetry from RasPi4B to SQS",
+  "actions": [
+    {
+      "sqs": {
+        "roleArn": "arn:aws:iam::596633517506:role/raspi4b-iot-to-sqs-rule-role",
+        "queueUrl": "https://sqs.eu-central-1.amazonaws.com/596633517506/raspi4b-telemetry-queue",
+        "useBase64": false
+      }
+    }
+  ]
+}
