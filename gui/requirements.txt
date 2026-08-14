@@ -1,0 +1,12 @@
+boto3
+
+# PyQt6, PyQt6-Charts (QtCharts), and their Qt6 runtime are NOT pip-installed here --
+# this venv is created with --system-site-packages to reuse the apt-installed system
+# packages (python3-pyqt6, python3-pyqt6.qtcharts, ...), which match the system's Qt6
+# build. Mixing those with pip's separately-bundled PyQt6-Qt6/PyQt6-Charts-Qt6 wheels
+# risks an ABI mismatch between two different Qt6 runtimes loaded into the same process.
+#
+# Setup on a fresh checkout:
+#   python3 -m venv --system-site-packages gui/venv
+#   sudo apt install python3-pyqt6 python3-pyqt6.qtquick python3-pyqt6.qtqml python3-pyqt6.qtcharts
+#   ./gui/venv/bin/pip install -r gui/requirements.txt
